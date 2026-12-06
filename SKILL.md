@@ -70,4 +70,4 @@ No inventar citas, páginas ni cifras. No presentar consejo popular (lectura vel
 
 ## Fuentes y detalle
 
-Niveles y taxonomías, Kintsch, estrategias y su evidencia, lectura lateral y SIFT, mitos con sus refutaciones y todas las fuentes en [references/comprension-y-lectura-critica.md](references/comprension-y-lectura-critica.md). Investigación compilada en diciembre de 2026.
+Niveles y taxonomías, Kintsch, estrategias y su evidencia, lectura lateral y SIFT, mitos con sus refutaciones y todas las fuentes en [references/comprension-y-lectura-critica.md](references/comprension-y-lectura-critica.md). El proceso completo que rodea a la lectura — formular la pregunta, buscar las fuentes, triangularlas y documentar — vive en la skill compañera `investigacion-e-indagacion`: ésta juzga el texto ya localizado; aquélla decide qué textos buscar y qué conclusión aguantan entre todos. Investigación compilada en diciembre de 2026.
